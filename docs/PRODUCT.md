@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Prepare encrypted-message metadata and recipient hints without exposing plaintext.
+Wrap your text in a hashed JSON `claim` record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not encrypt, so the plaintext is in the output.
 
 ## User flow
 
